@@ -1,3 +1,1 @@
-# Welcome to your Lovable project
-
-TODO: Document your project here
+This project simulates a Pushdown Automaton using stack operations and step-by-step execution.
